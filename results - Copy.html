@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Results | VoteSphere</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20260715" />
+  </head>
+  <body data-page="results">
+    <div class="background-particles" id="particles"></div>
+    <div class="page-shell">
+      <nav class="navbar">
+        <a class="logo" href="index.html"><span class="logo-badge">🗳️</span> VoteSphere</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="candidates.html">Candidates</a>
+          <a href="results.html" class="active">Results</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html">Admin</a>
+        </div>
+        <a class="btn-outline" href="vote.html">Vote Again</a>
+      </nav>
+
+      <section class="dashboard-grid">
+        <div class="glow-card">
+          <h2>Tamil Nadu live results</h2>
+          <div class="chart-card">
+            <canvas id="results-chart"></canvas>
+          </div>
+        </div>
+        <div class="glow-card">
+          <div id="winner-card"></div>
+          <div id="result-list"></div>
+        </div>
+      </section>
+    </div>
+    <script src="assets/js/app.js?v=20260715"></script>
+  </body>
+</html>

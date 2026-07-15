@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Register | VoteSphere</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20260715" />
+  </head>
+  <body data-page="register">
+    <div class="background-particles" id="particles"></div>
+    <div class="page-shell">
+      <nav class="navbar">
+        <a class="logo" href="index.html"><span class="logo-badge">🗳️</span> VoteSphere</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="candidates.html">Candidates</a>
+          <a href="results.html">Results</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html">Admin</a>
+        </div>
+        <a class="btn-outline" href="login.html">Login</a>
+      </nav>
+
+      <div class="auth-card glow-card">
+        <h2>Create your voter profile</h2>
+        <div class="stepper">
+          <span class="step active">Profile</span>
+          <span class="step">Identity</span>
+          <span class="step">Complete</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill"></div></div>
+        <p class="helper-text" id="current-step">Step 1</p>
+        <div class="success-banner hidden">Registration complete. Redirecting to your dashboard…</div>
+        <form id="register-form">
+          <div class="form-step">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" required />
+            </div>
+            <button class="btn" type="button" data-next>Next</button>
+          </div>
+
+          <div class="form-step hidden">
+            <div class="input-row">
+              <div class="form-group">
+                <label for="age">Age</label>
+                <input id="age" name="age" type="number" required />
+              </div>
+              <div class="form-group">
+                <label for="constituency">Constituency</label>
+                <select id="constituency" name="constituency">
+                  <option>Chennai Central</option>
+                  <option>Chennai South</option>
+                  <option>Coimbatore North</option>
+                  <option>Coimbatore South</option>
+                  <option>Madurai Central</option>
+                  <option>Madurai North</option>
+                  <option>Salem West</option>
+                  <option>Salem North</option>
+                  <option>Tirunelveli</option>
+                  <option>Palayamkottai</option>
+                  <option>Vellore</option>
+                  <option>Arakkonam</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="photo">Upload profile photo</label>
+              <input id="photo" name="photo" type="file" accept="image/*" />
+              <img id="profile-preview" class="profile-preview" src="https://api.dicebear.com/7.x/thumbs/svg?seed=citizen" alt="Profile preview" />
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn-outline" type="button" data-prev>Back</button>
+              <button class="btn" type="button" data-next>Next</button>
+            </div>
+          </div>
+
+          <div class="form-step hidden">
+            <div class="form-group">
+              <label for="bio">Why do you want to vote?</label>
+              <textarea id="bio" name="bio" rows="4" placeholder="Share your motivation"></textarea>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn-outline" type="button" data-prev>Back</button>
+              <button class="btn" type="submit">Finish Registration</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script src="assets/js/app.js?v=20260715"></script>
+  </body>
+</html>

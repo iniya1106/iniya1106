@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Dashboard | VoteSphere</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20260715" />
+  </head>
+  <body data-page="dashboard">
+    <div class="background-particles" id="particles"></div>
+    <div class="page-shell">
+      <nav class="navbar">
+        <a class="logo" href="index.html"><span class="logo-badge">🗳️</span> VoteSphere</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="candidates.html">Candidates</a>
+          <a href="results.html">Results</a>
+          <a href="login.html">Login</a>
+          <a href="admin.html">Admin</a>
+        </div>
+        <a class="btn-outline" href="vote.html">Vote Now</a>
+      </nav>
+
+      <section class="dashboard-grid">
+        <div class="glow-card">
+          <h2>Welcome back, <span id="welcome-name">Citizen</span></h2>
+          <p class="helper-text">Your secure Tamil Nadu voting dashboard keeps your status, constituency details, and election updates in one place.</p>
+          <div class="stats-grid">
+            <div class="metric-card"><strong id="totals">0</strong><span>Total votes cast</span></div>
+            <div class="metric-card"><strong id="eligibility">Eligible</strong><span>Eligibility</span></div>
+            <div class="metric-card"><strong id="status">Live</strong><span>Election status</span></div>
+            <div class="metric-card"><strong id="candidate-count">0</strong><span>Candidates</span></div>
+          </div>
+          <div class="vote-card" style="margin-top: 16px;">
+            <p><strong>District notice</strong></p>
+            <p class="helper-text">Polling is active for Chennai, Coimbatore, Madurai, Salem, Tirunelveli, and Vellore.</p>
+          </div>
+        </div>
+        <div class="glow-card">
+          <h3>Quick actions</h3>
+          <div class="vote-card">
+            <p><strong>Voting eligibility</strong></p>
+            <p class="helper-text">You can participate in this election using your registered Tamil Nadu profile.</p>
+            <a class="btn" href="vote.html">Start Voting</a>
+          </div>
+          <div class="vote-card" style="margin-top: 12px;">
+            <p><strong>Live constituency</strong></p>
+            <p class="helper-text">Your constituency choice is recorded for verification during polling.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="assets/js/app.js?v=20260715"></script>
+  </body>
+</html>
